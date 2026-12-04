@@ -40,9 +40,9 @@ Evaluate the model with test accuracy, confusion matrix, classification report, 
 
 ## PROGRAM
 
-### Name: SHUSHRUTH M
+### Name: BARATHRAJ N
 
-### Register Number: 212225243002
+### Register Number: 212225043001
 
 ```python
 # Step 1: Import Libraries
